@@ -1,0 +1,2 @@
+Run_name,LSTM_units,Learning_rate,Batch_size,Maximum_epochs,MSE_Normalized,RMSE_Normalized,Training_loss_at_best_epoch,MSE_Celsius_squared,RMSE_Celsius,MAE_Celsius,Best_validation_loss,Best_epoch,Final_training_loss,Final_validation_loss,Epochs_completed,Model_parameters,Validation_samples
+LSTM_Experiment_3,32,0.001,128,10,0.130719365274049,0.3615513314510804,0.09976455569267273,9.746892758819152,3.122001402757397,2.4601545856742475,0.13071928918361664,10,0.09976455569267273,0.13071928918361664,10,5153,118352

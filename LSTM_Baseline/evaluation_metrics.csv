@@ -1,0 +1,2 @@
+MSE_Celsius_squared,RMSE_Celsius,MAE_Celsius,Best_validation_loss,Best_epoch,Final_training_loss,Final_validation_loss,Epochs_completed,Model_parameters,Validation_samples
+9.840795425807578,3.1370042119524766,2.4586597328436555,0.13197870552539825,10,0.09903990477323532,0.13197870552539825,10,5153,118352
